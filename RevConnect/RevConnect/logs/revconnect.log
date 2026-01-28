@@ -1,0 +1,58 @@
+2026-01-28 09:46:14 [main] INFO  rev.connect.Main - === Welcome to RevConnect ===
+2026-01-28 09:46:14 [main] INFO  rev.connect.Main - 1. Sign up
+2026-01-28 09:46:14 [main] INFO  rev.connect.Main - 2. Login
+2026-01-28 09:46:14 [main] INFO  rev.connect.Main - 3. Forgot Password
+2026-01-28 09:46:14 [main] INFO  rev.connect.Main - 4. Exit
+2026-01-28 09:46:14 [main] INFO  rev.connect.Main - Choose an option:
+2026-01-28 09:46:19 [main] INFO  rev.connect.controller.UserController - === Login ===
+2026-01-28 09:46:19 [main] INFO  rev.connect.controller.UserController - Email: 
+2026-01-28 09:46:26 [main] INFO  rev.connect.controller.UserController - Password: 
+2026-01-28 09:46:30 [main] INFO  rev.connect.service.UserService - Login attempt for email asrita@gmail.com
+2026-01-28 09:46:30 [main] INFO  rev.connect.service.UserService - Login successful for userId 1
+2026-01-28 09:46:30 [main] INFO  rev.connect.controller.UserController - Welcome, asrita
+2026-01-28 09:46:30 [main] INFO  rev.connect.Main - Login successful! Welcome asrita
+2026-01-28 09:46:30 [main] INFO  rev.connect.Main - 
+=== Main Menu ===
+2026-01-28 09:46:30 [main] INFO  rev.connect.Main - 1. Posts
+2026-01-28 09:46:30 [main] INFO  rev.connect.Main - 2. Comments
+2026-01-28 09:46:30 [main] INFO  rev.connect.Main - 3. Likes
+2026-01-28 09:46:30 [main] INFO  rev.connect.Main - 4. Follow / Unfollow
+2026-01-28 09:46:30 [main] INFO  rev.connect.Main - 5. Connections
+2026-01-28 09:46:30 [main] INFO  rev.connect.Main - 6. Messages
+2026-01-28 09:46:30 [main] INFO  rev.connect.Main - 7. Notifications
+2026-01-28 09:46:30 [main] INFO  rev.connect.Main - 8. Security Settings
+2026-01-28 09:46:30 [main] INFO  rev.connect.Main - 9. User Actions
+2026-01-28 09:46:30 [main] INFO  rev.connect.Main - 10. Logout
+2026-01-28 09:46:48 [main] INFO  rev.connect.Main - Logged out successfully.
+2026-01-28 09:46:48 [main] INFO  rev.connect.Main - === Welcome to RevConnect ===
+2026-01-28 09:46:48 [main] INFO  rev.connect.Main - 1. Sign up
+2026-01-28 09:46:48 [main] INFO  rev.connect.Main - 2. Login
+2026-01-28 09:46:48 [main] INFO  rev.connect.Main - 3. Forgot Password
+2026-01-28 09:46:48 [main] INFO  rev.connect.Main - 4. Exit
+2026-01-28 09:46:48 [main] INFO  rev.connect.Main - Choose an option:
+2026-01-28 09:46:50 [main] INFO  rev.connect.controller.UserController - === Register ===
+2026-01-28 09:46:50 [main] INFO  rev.connect.controller.UserController - Email: 
+2026-01-28 09:46:58 [main] INFO  rev.connect.controller.UserController - Username: 
+2026-01-28 09:47:06 [main] INFO  rev.connect.controller.UserController - Password: 
+2026-01-28 09:47:14 [main] INFO  rev.connect.controller.UserController - Role (PERSONAL/CREATOR/BUSINESS): 
+2026-01-28 09:47:22 [main] INFO  rev.connect.service.UserService - Registering user with email asrita6@gmail.com
+2026-01-28 09:47:22 [main] INFO  rev.connect.dao.UserDAO - User created: email=asrita6@gmail.com, username=Asrita6@123
+2026-01-28 09:47:22 [main] INFO  rev.connect.service.UserService - User registration result=true
+2026-01-28 09:47:22 [main] INFO  rev.connect.controller.UserController - Registration successful.
+2026-01-28 09:47:22 [main] INFO  rev.connect.service.UserService - Login attempt for email asrita6@gmail.com
+2026-01-28 09:47:22 [main] INFO  rev.connect.service.UserService - Login successful for userId 6
+2026-01-28 09:47:22 [main] INFO  rev.connect.controller.UserController - Do you want to set up your profile now? (YES/NO)
+2026-01-28 09:47:34 [main] INFO  rev.connect.controller.UserController - === Setup Profile ===
+2026-01-28 09:47:34 [main] INFO  rev.connect.controller.UserController - Enter Name (or press Enter to skip): 
+2026-01-28 09:47:43 [main] INFO  rev.connect.controller.UserController - Enter Bio: 
+2026-01-28 09:47:48 [main] INFO  rev.connect.controller.UserController - Enter Location: 
+2026-01-28 09:47:55 [main] INFO  rev.connect.controller.UserController - Enter Website: 
+2026-01-28 09:48:11 [main] INFO  rev.connect.dao.ProfileDAO - Profile created for userId=6
+2026-01-28 09:48:11 [main] INFO  rev.connect.controller.UserController - Basic profile created.
+2026-01-28 09:48:11 [main] INFO  rev.connect.Main - === Welcome to RevConnect ===
+2026-01-28 09:48:11 [main] INFO  rev.connect.Main - 1. Sign up
+2026-01-28 09:48:11 [main] INFO  rev.connect.Main - 2. Login
+2026-01-28 09:48:11 [main] INFO  rev.connect.Main - 3. Forgot Password
+2026-01-28 09:48:11 [main] INFO  rev.connect.Main - 4. Exit
+2026-01-28 09:48:11 [main] INFO  rev.connect.Main - Choose an option:
+2026-01-28 09:48:17 [main] INFO  rev.connect.Main - Exiting application. Goodbye!
